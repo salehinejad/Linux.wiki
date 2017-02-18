@@ -10,6 +10,6 @@ Welcome to the Linux wiki!
 
 
 #Search    
-find . -type d | grep DIRNAME
+`find . -type d | grep DIRNAME`    
 
 
